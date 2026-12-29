@@ -1,6 +1,6 @@
 ﻿// See https://aka.ms/new-console-template for more information
 using BenchmarkDotNet.Running;
 
-using GHLearning.LookupPerformanceSample.Benchmarks;
+using SampleLookupPerformance.Benchmarks;
 
 BenchmarkRunner.Run<MenuBenchmark>();

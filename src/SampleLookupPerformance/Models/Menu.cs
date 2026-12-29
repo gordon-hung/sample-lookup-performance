@@ -1,4 +1,4 @@
-﻿namespace GHLearning.LookupPerformanceSample.Models;
+﻿namespace SampleLookupPerformance.Models;
 
 public class Menu
 {
