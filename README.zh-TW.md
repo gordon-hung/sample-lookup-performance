@@ -1,6 +1,6 @@
 # sample-lookup-performance
 
-![Benchmark](https://img.shields.io/badge/Benchmark-DotNet-blue)
+![Benchmark](https://img.shields.io/badge/Benchmark-DotNet-blue) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-lookup-performance)
 
 [English](README.md) | **繁體中文**
 
