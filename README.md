@@ -1,6 +1,6 @@
 # sample-lookup-performance
 
-![Benchmark](https://img.shields.io/badge/Benchmark-DotNet-blue) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-lookup-performance)
+![Benchmark](https://img.shields.io/badge/Benchmark-DotNet-blue) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-lookup-performance) [![codecov](https://codecov.io/github/gordon-hung/sample-lookup-performance/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-lookup-performance)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -76,6 +76,14 @@ The numbers below were measured earlier on .NET 10; re-run the benchmark to get 
 
 * [BenchmarkDotNet documentation](https://benchmarkdotnet.org/)
 * [Enumerable.ToLookup](https://learn.microsoft.com/dotnet/api/system.linq.enumerable.tolookup)
+
+## Running the tests
+
+```bash
+dotnet test
+```
+
+The tests in `tests/SampleLookupPerformance.Tests` check that both approaches return the same result; they do not run the benchmark.
 
 ## For AI agents
 

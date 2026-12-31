@@ -21,15 +21,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 - Root namespace: `SampleLookupPerformance.*`. Keep namespaces aligned with project and folder names.
 - Projects:
   - `src/SampleLookupPerformance/SampleLookupPerformance.csproj` (library/app)
+  - `tests/SampleLookupPerformance.Tests/SampleLookupPerformance.Tests.csproj` (tests)
 
 ## Build and test
 
 ```bash
 dotnet restore
 dotnet build
+dotnet test
 ```
 
-This repository has no test projects. At minimum, make sure `dotnet build` succeeds without new warnings.
+Tests must stay isolated: call `MenuBuilder` and the benchmark methods directly, and never start `BenchmarkRunner` from a test. Keep line coverage at 80% or above, and make sure `dotnet build` succeeds without new warnings.
+
+CI runs on GitHub Actions: `.github/workflows/codecov.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
 
 ## Conventions
 

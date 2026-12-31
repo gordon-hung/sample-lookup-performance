@@ -1,6 +1,6 @@
 # sample-lookup-performance
 
-![Benchmark](https://img.shields.io/badge/Benchmark-DotNet-blue) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-lookup-performance)
+![Benchmark](https://img.shields.io/badge/Benchmark-DotNet-blue) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-lookup-performance) [![codecov](https://codecov.io/github/gordon-hung/sample-lookup-performance/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-lookup-performance)
 
 [English](README.md) | **繁體中文**
 
@@ -76,6 +76,14 @@ dotnet run -c Release --project src/SampleLookupPerformance
 
 * [BenchmarkDotNet 官方文件](https://benchmarkdotnet.org/)
 * [Enumerable.ToLookup](https://learn.microsoft.com/zh-tw/dotnet/api/system.linq.enumerable.tolookup)
+
+## 執行測試
+
+```bash
+dotnet test
+```
+
+`tests/SampleLookupPerformance.Tests` 的測試確認兩種寫法結果相同，不會執行 benchmark。
 
 ## 給 AI agent
 
